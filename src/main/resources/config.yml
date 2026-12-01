@@ -1,0 +1,7 @@
+# 약탈(Looting) 마법 1레벨당 드랍 확률이 (기본 확률 x (1 + 레벨 x 이 값)) 로 증가합니다.
+# 예) 0.15 이면 약탈 III 에서 확률 x1.45
+looting-bonus-per-level: 0.15
+
+# 모든 드랍 확률에 곱해지는 전역 배율입니다. (이벤트용: 2.0 이면 모든 확률 2배, 최대 100%)
+# 게임 내에서 /mobdrops multiplier <값> 으로도 바꿀 수 있어요.
+global-chance-multiplier: 1.0

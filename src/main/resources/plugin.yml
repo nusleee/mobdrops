@@ -1,0 +1,16 @@
+name: MobDrops
+version: 1.0.0
+main: com.example.mobdrops.MobDropsPlugin
+api-version: '1.20'
+softdepend: [MythicMobs]
+description: GUI로 몬스터(바닐라/MythicMobs) 드랍 테이블을 설정하는 플러그인
+commands:
+  mobdrops:
+    description: 몹 드랍 설정 GUI 열기
+    usage: /mobdrops [edit|list|copy|multiplier|reload]
+    aliases: [mobdrop, mdrops]
+    permission: mobdrops.admin
+permissions:
+  mobdrops.admin:
+    description: 몹 드랍 설정 권한
+    default: op
